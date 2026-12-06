@@ -167,7 +167,7 @@ export const PyqView: React.FC = () => {
           <div className="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-xs space-y-4">
             <h2 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <BarChart2 className="w-4 h-4 text-emerald-500" />
-              <span>Historical Topic Frequency Heatmap (2020–2025 Papers)</span>
+              <span>Historical Topic Frequency Heatmap (2020–2026 Papers)</span>
             </h2>
 
             <div className="overflow-x-auto">

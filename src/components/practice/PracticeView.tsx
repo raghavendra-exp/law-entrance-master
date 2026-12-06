@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { useApp } from '../../hooks/useAppContext';
 import { QUESTION_BANK } from '../../data/questions/questionBank';
 import { QuestionSourceType, Difficulty } from '../../types';
@@ -20,7 +20,7 @@ export const PracticeView: React.FC = () => {
 
   const [selectedExam, setSelectedExam] = useState<string>(exam || 'ALL');
   const [selectedSection, setSelectedSection] = useState<string>(viewPayload?.section || 'ALL');
-  const [selectedSourceType, setSelectedSourceType] = useState<string>('ALL');
+  const [selectedSourceType, setSelectedSourceType] = useState<string>(viewPayload?.sourceType || 'ALL');
   const [selectedDifficulty, setSelectedDifficulty] = useState<string>('ALL');
   const [searchQuery, setSearchQuery] = useState<string>(viewPayload?.topic || '');
   const [userAnswers, setUserAnswers] = useState<Record<string, number>>({});
@@ -30,6 +30,19 @@ export const PracticeView: React.FC = () => {
   // Pagination
   const [currentPage, setCurrentPage] = useState(1);
   const itemsPerPage = 10;
+
+  useEffect(() => {
+    if (viewPayload?.section !== undefined) {
+      setSelectedSection(viewPayload.section || 'ALL');
+    }
+    if (viewPayload?.sourceType !== undefined) {
+      setSelectedSourceType(viewPayload.sourceType || 'ALL');
+    }
+    if (viewPayload?.topic !== undefined) {
+      setSearchQuery(viewPayload.topic || '');
+    }
+    setCurrentPage(1);
+  }, [viewPayload]);
 
   // Filtered dataset
   const filteredQuestions = useMemo(() => {

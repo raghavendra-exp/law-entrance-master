@@ -2,6 +2,114 @@ import { LegalCurrentAffair } from '../../types';
 
 export const LEGAL_CURRENT_AFFAIRS: LegalCurrentAffair[] = [
   {
+    id: 'lca-2026-menstrual-hygiene-art21',
+    date: '2026-01-30',
+    headline: 'Supreme Court Holds Access to Menstrual Hygiene Infrastructure in Schools as a Fundamental Right Under Articles 21 & 14',
+    headlineHi: 'सर्वोच्च न्यायालय ने विद्यालयों में मासिक धर्म स्वच्छता सुविधाओं को अनुच्छेद 21 और 14 के तहत मौलिक अधिकार माना',
+    category: 'Supreme Court',
+    courtOrAuthority: 'Supreme Court of India (Division Bench)',
+    caseCitation: 'Dr. Jaya Thakur v. Government of India & Ors. (2026)',
+    benchMembers: 'Justices J.B. Pardiwala and R. Mahadevan',
+    relatedArticleOrAct: 'Article 21 (Right to Life & Dignity), Article 14 (Equality), Article 21A (Right to Education)',
+    summary: 'The Supreme Court ruled that the absence of gender-segregated sanitation facilities and proper menstrual hygiene absorbents for adolescent school girls infringes their fundamental right to dignity, health, and equal access to education under Articles 14, 21, and 21A.',
+    summaryHi: 'सर्वोच्च न्यायालय ने व्यवस्था दी कि विद्यालयों में अलग शौचालय और स्वच्छता सुविधाओं का अभाव छात्राओं के सम्मान, स्वास्थ्य और शिक्षा के मौलिक अधिकार का उल्लंघन है।',
+    legalRelevance: 'High-yield expansion of Article 21 socio-economic rights jurisprudence alongside Right to Education (Article 21A) for CLAT Legal & Current Affairs passages.',
+    legalRelevanceHi: 'अनुच्छेद 21 के विस्तार और शिक्षा के अधिकार (अनुच्छेद 21A) पर आधारित विधिक गद्यांशों के लिए अत्यंत उपयोगी।',
+    exam: ['CLAT', 'AILET'],
+    source: 'Supreme Court of India Official Judgment Repository',
+    lastVerified: '2026-12-06'
+  },
+  {
+    id: 'lca-2026-corporate-mens-rea',
+    date: '2026-02-15',
+    headline: 'Supreme Court Clarifies Corporate Criminal Liability, Attribution of Mens Rea & Quashing Scope Under BNSS',
+    headlineHi: 'सर्वोच्च न्यायालय ने कॉर्पोरेट आपराधिक दायित्व, आपराधिक मनःस्थिति (Mens Rea) और BNSS के तहत रद्द करने के दायरे को स्पष्ट किया',
+    category: 'Supreme Court',
+    courtOrAuthority: 'Supreme Court of India',
+    caseCitation: 'Sanofi India Ltd. v. Central Bureau of Investigation (2026)',
+    benchMembers: 'Justices J.B. Pardiwala and Manoj Misra',
+    relatedArticleOrAct: 'Bharatiya Nagarik Suraksha Sanhita (BNSS) / Section 482 CrPC, Corporate Criminal Liability',
+    summary: 'Examining when criminal intent (mens rea) can be attributed to corporate juristic persons and office bearers, the Court reiterated rigorous boundaries for High Courts exercising inherent quashing jurisdiction to prevent abuse of process.',
+    summaryHi: 'कंपनियों और उनके पदाधिकारियों पर आपराधिक दायित्व के आरोपण तथा उच्च न्यायालय की अंतर्निहित शक्तियों की सीमाओं को स्पष्ट किया गया।',
+    legalRelevance: 'Crucial for Criminal Law and Corporate Governance passages examining vicarious corporate culpability and inherent judicial powers.',
+    legalRelevanceHi: 'आपराधिक कानून में कॉर्पोरेट दायित्व और उच्च न्यायालय की शक्तियों के विश्लेषण हेतु महत्वपूर्ण।',
+    exam: ['CLAT', 'AILET'],
+    source: 'Supreme Court of India Judgments',
+    lastVerified: '2026-12-06'
+  },
+  {
+    id: 'lca-2025-governor-assent-art200',
+    date: '2025-11-20',
+    headline: '5-Judge Constitution Bench Renders Presidential Reference Opinion on Gubernatorial Powers Under Articles 200 & 201',
+    headlineHi: '5-न्यायाधीशों की संविधान पीठ ने अनुच्छेद 200 और 201 के तहत राज्यपाल की शक्तियों पर राष्ट्रपति संदर्भ में राय दी',
+    category: 'Constitutional Law',
+    courtOrAuthority: 'Supreme Court of India (5-Judge Constitution Bench)',
+    caseCitation: 'In Re: Presidential Reference Under Article 143(1) on Articles 200 & 201 (2025)',
+    benchMembers: 'CJI B.R. Gavai-led 5-Judge Constitution Bench',
+    relatedArticleOrAct: 'Article 143(1), Article 200 (Assent to State Bills), Article 201 (Bills Reserved for President)',
+    summary: 'Delivering an advisory opinion under Article 143(1), the 5-Judge Bench clarified that courts generally cannot prescribe fixed judicial timelines for Governors or the President where the constitutional text omits them, while preserving narrow judicial review ("limited mandamus") against indefinite, unexplained inaction.',
+    summaryHi: 'अनुच्छेद 143(1) के तहत सलाहकारी मत देते हुए संविधान पीठ ने स्पष्ट किया कि न्यायालय सामान्यतः राज्यपाल या राष्ट्रपति के लिए समयसीमा तय नहीं कर सकते, लेकिन अनिश्चितकालीन और अकारण निष्क्रियता पर सीमित न्यायिक समीक्षा संभव है।',
+    legalRelevance: 'Landmark authority on Indian federalism, Governor–State Legislature friction, Separation of Powers, and Advisory Jurisdiction (Article 143).',
+    legalRelevanceHi: 'संघवाद, राज्यपाल की भूमिका, शक्ति पृथक्करण और सलाहकारी क्षेत्राधिकार पर प्रमुख संवैधानिक संदर्भ।',
+    exam: ['CLAT', 'AILET'],
+    source: 'Supreme Court Observer & Official SCR',
+    lastVerified: '2026-12-06'
+  },
+  {
+    id: 'lca-2025-arbitration-modification',
+    date: '2025-04-30',
+    headline: '5-Judge Bench (4:1) Rules Courts Hold Limited Power to Modify Arbitral Awards Under Section 34 of Arbitration Act',
+    headlineHi: '5-न्यायाधीशों की पीठ (4:1) ने मध्यस्थता अधिनियम की धारा 34 के तहत पंचाट में सीमित संशोधन की शक्ति को मान्यता दी',
+    category: 'Supreme Court',
+    courtOrAuthority: 'Supreme Court of India (5-Judge Constitution Bench)',
+    caseCitation: 'Gayatri Balasamy v. M/s ISG Novasoft Technologies Ltd. (2025)',
+    benchMembers: '5-Judge Constitution Bench (4:1 Majority)',
+    relatedArticleOrAct: 'Arbitration and Conciliation Act, 1996 (Sections 34 & 37), Article 142',
+    summary: 'Resolving longstanding doctrinal conflict, the Constitution Bench majority held that courts under Section 34 possess narrow, limited authority to sever invalid portions or rectify clerical, computational, and manifest errors in an arbitral award rather than strictly being forced into an all-or-nothing annulment.',
+    summaryHi: 'बहुमत से निर्णय दिया गया कि धारा 34 के तहत न्यायालय लिपिकीय या स्पष्ट त्रुटियों को सुधारने और अवैध हिस्सों को अलग करने के लिए पंचाट में सीमित संशोधन कर सकते हैं।',
+    legalRelevance: 'Frequently tested in Commercial Dispute Resolution and Statutory Interpretation passages for both CLAT UG and CLAT PG.',
+    legalRelevanceHi: 'वाणिज्यिक मध्यस्थता कानून और धारा 34 की व्याख्या पर आधारित प्रश्नों के लिए अत्यंत महत्वपूर्ण।',
+    exam: ['CLAT', 'AILET'],
+    source: 'Supreme Court Observer & SCR',
+    lastVerified: '2026-12-06'
+  },
+  {
+    id: 'lca-2025-waqf-amendment-act',
+    date: '2025-04-05',
+    headline: 'Parliament Enacts Waqf (Amendment) Act, 2025 (UMEED Act Framework) Overhauling Waqf Governance',
+    headlineHi: 'संसद ने वक्फ प्रशासन में सुधार हेतु वक्फ (संशोधन) अधिनियम, 2025 (UMEED ढांचा) पारित किया',
+    category: 'New Acts & Bills',
+    courtOrAuthority: 'Parliament of India / Ministry of Minority Affairs',
+    caseCitation: 'Unified Waqf Management, Empowerment, Efficiency and Development (UMEED) Act Framework, 2025',
+    benchMembers: 'Enacted by Parliament of India',
+    relatedArticleOrAct: 'Waqf Act 1995 (Amended), Articles 25 & 26, Statutory Property Governance',
+    summary: 'Passed in April 2025, the Act amends the Waqf Act 1995 to mandate centralized digital registration of properties, strengthened audit controls, statutory appellate mechanisms, elimination of unrecorded "waqf by user" claims prospectively, and inclusive board representation.',
+    summaryHi: 'अप्रैल 2025 में पारित यह अधिनियम केंद्रीयकृत डिजिटल पंजीकरण, सख्त ऑडिट, और बोर्ड में विविध प्रतिनिधित्व का प्रावधान करता है।',
+    legalRelevance: 'Core topic linking Parliamentary Legislation, Property Law, Religious Endowments, and Constitutional Articles 25–26.',
+    legalRelevanceHi: 'संसदीय कानून, संपत्ति विवाद और धार्मिक स्वायत्तता (अनुच्छेद 25-26) के बीच संतुलन पर प्रमुख विषय।',
+    exam: ['CLAT', 'AILET'],
+    source: 'Gazette of India, Ministry of Law and Justice',
+    lastVerified: '2026-12-06'
+  },
+  {
+    id: 'lca-2025-cji-surya-kant',
+    date: '2025-11-24',
+    headline: 'Justice Surya Kant Sworn In as the 53rd Chief Justice of India Following Justice B.R. Gavai',
+    headlineHi: 'न्यायमूर्ति सूर्यकांत ने भारत के 53वें मुख्य न्यायाधीश (CJI) के रूप में शपथ ग्रहण की',
+    category: 'Appointments',
+    courtOrAuthority: 'Rashtrapati Bhavan / Supreme Court of India',
+    caseCitation: 'Constitutional Appointment Under Article 124(2)',
+    benchMembers: '53rd CJI Justice Surya Kant (Nov 2025 – Feb 2027)',
+    relatedArticleOrAct: 'Article 124(2) (Appointment of Supreme Court Judges), Memorandum of Procedure',
+    summary: 'Following the consecutive tenures of 51st CJI Sanjiv Khanna (Nov 2024 – May 2025) and 52nd CJI B.R. Gavai (May 2025 – Nov 2025), Justice Surya Kant assumed office as the 53rd Chief Justice of India on November 24, 2025.',
+    summaryHi: 'न्यायमूर्ति संजीव खन्ना (51वें CJI) और न्यायमूर्ति बी.आर. गवई (52वें CJI) के बाद न्यायमूर्ति सूर्यकांत ने 24 नवंबर 2025 को 53वें CJI के रूप में पदभार संभाला।',
+    legalRelevance: 'Essential static-plus-current GK factual milestone tested directly in AILET Section B and CLAT Current Affairs.',
+    legalRelevanceHi: 'AILET और CLAT करेंट अफेयर्स के लिए संवैधानिक नियुक्तियों से जुड़ा अनिवार्य तथ्य।',
+    exam: ['CLAT', 'AILET'],
+    source: 'Supreme Court of India Official Portal',
+    lastVerified: '2026-12-06'
+  },
+  {
     id: 'lca-2024-sc-subclassification',
     date: '2024-08-01',
     headline: '7-Judge Constitution Bench Upholds Sub-classification of Scheduled Castes (SC) & Scheduled Tribes (ST) for Affirmative Action',
@@ -17,7 +125,7 @@ export const LEGAL_CURRENT_AFFAIRS: LegalCurrentAffair[] = [
     legalRelevanceHi: 'अनुच्छेद 14 के तहत वास्तविक समानता बनाम औपचारिक समानता पर CLAT विधिक तर्कशक्ति गद्यांशों के लिए अत्यंत महत्वपूर्ण।',
     exam: ['CLAT', 'AILET'],
     source: 'Supreme Court of India Official Judgment Repository',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'lca-2024-bns-enactment',
@@ -35,7 +143,7 @@ export const LEGAL_CURRENT_AFFAIRS: LegalCurrentAffair[] = [
     legalRelevanceHi: 'CLAT और AILET विधिक तर्कशक्ति गद्यांश अब क्लासिक सिद्धांतों के साथ नए बीएनएस संविधिक प्रावधानों को शामिल करते हैं।',
     exam: ['CLAT', 'AILET'],
     source: 'Gazette of India, Ministry of Law and Justice',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'lca-2024-electoral-bonds',
@@ -53,7 +161,7 @@ export const LEGAL_CURRENT_AFFAIRS: LegalCurrentAffair[] = [
     legalRelevanceHi: 'CLAT विधिक तर्कशक्ति में संवैधानिक "आनुपातिकता परीक्षण" (Proportionality Test) के लिए मानक निर्णय।',
     exam: ['CLAT', 'AILET'],
     source: 'Supreme Court Reports (SCR)',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'lca-2024-nature-climate-right',
@@ -71,7 +179,25 @@ export const LEGAL_CURRENT_AFFAIRS: LegalCurrentAffair[] = [
     legalRelevanceHi: 'पर्यावरण कानून और अनुच्छेद 21 के विस्तार पर CLAT गद्यांशों के लिए अत्यंत उपयोगी।',
     exam: ['CLAT', 'AILET'],
     source: 'Supreme Court of India Judgments',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
+  },
+  {
+    id: 'lca-2025-dpdp-rules',
+    date: '2025-11-14',
+    headline: 'MeitY Operationalizes Digital Personal Data Protection (DPDP) Rules & Data Protection Board Governance',
+    headlineHi: 'डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) नियम एवं डेटा संरक्षण बोर्ड ढांचा लागू',
+    category: 'New Acts & Bills',
+    courtOrAuthority: 'Ministry of Electronics & Information Technology (MeitY)',
+    caseCitation: 'DPDP Rules Framework under DPDP Act, 2023 (Act No. 22 of 2023)',
+    benchMembers: 'Statutory Rulemaking Notification',
+    relatedArticleOrAct: 'Article 21 (Justice K.S. Puttaswamy v. Union of India privacy doctrine), DPDP Act 2023',
+    summary: 'The DPDP Rules establish compliance protocols for Data Fiduciaries, granular verifiable parental consent for minors, mandatory data breach notification timelines, Consent Managers, and digital operations of the Data Protection Board of India (DPBI).',
+    summaryHi: 'डीपीडीपी नियम डेटा फिड्यूशियरी के दायित्व, बच्चों के डेटा हेतु सत्यापित सहमति, डेटा उल्लंघन सूचना और डेटा सुरक्षा बोर्ड के कामकाज को निर्धारित करते हैं।',
+    legalRelevance: 'Key topic for modern technology, AI governance, and privacy law passages in CLAT Legal and Logical Reasoning.',
+    legalRelevanceHi: 'CLAT विधिक और तार्किक तर्कशक्ति में आधुनिक प्रौद्योगिकी और निजता कानून पर प्रमुख विषय।',
+    exam: ['CLAT', 'AILET'],
+    source: 'MeitY Official Notification',
+    lastVerified: '2026-12-06'
   },
   {
     id: 'lca-2024-arbitration-unstamped',
@@ -89,43 +215,7 @@ export const LEGAL_CURRENT_AFFAIRS: LegalCurrentAffair[] = [
     legalRelevanceHi: 'वाणिज्यिक विवादों में "सक्षमता-सक्षमता" और मध्यस्थता खंड की स्वायत्तता का विश्लेषण।',
     exam: ['CLAT', 'AILET'],
     source: 'Supreme Court Reports',
-    lastVerified: '2026-09-28'
-  },
-  {
-    id: 'lca-2024-dpdp-rules',
-    date: '2024-06-15',
-    headline: 'Digital Personal Data Protection (DPDP) Act 2023 Regulatory Rules Framework & Data Protection Board Setup',
-    headlineHi: 'डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम 2023 नियामक नियम और डेटा संरक्षण बोर्ड',
-    category: 'New Acts & Bills',
-    courtOrAuthority: 'Ministry of Electronics & Information Technology (MeitY)',
-    caseCitation: 'Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023)',
-    benchMembers: 'Statutory Body Notification',
-    relatedArticleOrAct: 'Article 21 (Justice K.S. Puttaswamy v. Union of India privacy doctrine)',
-    summary: 'The operationalization of the DPDP Act sets cross-border data transfer guidelines, defines Consent Managers and Significant Data Fiduciaries, and establishes financial penalties up to Rs 250 crore for severe data breaches. It establishes individual rights to access, correction, and erasure of personal data.',
-    summaryHi: 'डीपीडीपी अधिनियम के तहत डेटा सुरक्षा बोर्ड की स्थापना और डेटा उल्लंघन पर 250 करोड़ रुपये तक के जुर्माने का प्रावधान।',
-    legalRelevance: 'Key topic for modern technology and privacy law passages in CLAT Legal and Logical Reasoning.',
-    legalRelevanceHi: 'CLAT विधिक और तार्किक तर्कशक्ति में आधुनिक प्रौद्योगिकी और निजता कानून पर प्रमुख विषय।',
-    exam: ['CLAT', 'AILET'],
-    source: 'Ministry of Law and Justice, Gazette Notification',
-    lastVerified: '2026-09-28'
-  },
-  {
-    id: 'lca-2023-marriage-equality',
-    date: '2023-10-17',
-    headline: '5-Judge Bench Declines to Legalize Same-Sex Marriage via Judicial Fiat, Reaffirms Doctrine of Separation of Powers',
-    headlineHi: '5-न्यायाधीशों की पीठ ने न्यायिक आदेश से समलैंगिक विवाह को वैध बनाने से इनकार किया, शक्ति पृथक्करण सिद्धांत दोहराया',
-    category: 'Constitutional Law',
-    courtOrAuthority: 'Supreme Court of India (Constitution Bench)',
-    caseCitation: 'Supriyo @ Supriya Chakraborty & Anr. v. Union of India (2023 INSC 920)',
-    benchMembers: 'CJI D.Y. Chandrachud, Justices Sanjay Kishan Kaul, S. Ravindra Bhat, Hima Kohli, P.S. Narasimha',
-    relatedArticleOrAct: 'Special Marriage Act 1954, Article 14, Article 19, Article 21, Separation of Powers',
-    summary: 'The Constitution Bench unanimously held that there is no unqualified fundamental right to marry under the Indian Constitution. The majority (3:2) ruled that modifying the Special Marriage Act to include queer couples falls squarely within the legislative domain of Parliament, not the judiciary. However, the Court directed the Union to form a high-powered committee to address practical administrative rights for queer partners.',
-    summaryHi: 'सर्वोच्च न्यायालय ने माना कि विवाह का कोई असीमित मौलिक अधिकार नहीं है और विशेष विवाह अधिनियम में संशोधन करना संसद का विशेषाधिकार है, न्यायपालिका का नहीं।',
-    legalRelevance: 'Classic illustration of the Doctrine of Separation of Powers, Judicial Restraint vs Judicial Activism.',
-    legalRelevanceHi: 'शक्ति पृथक्करण का सिद्धांत और न्यायिक संयम बनाम न्यायिक सक्रियता का उत्कृष्ट उदाहरण।',
-    exam: ['CLAT', 'AILET'],
-    source: 'Supreme Court of India Verdict',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'lca-2023-art370-abrogation',
@@ -137,12 +227,12 @@ export const LEGAL_CURRENT_AFFAIRS: LegalCurrentAffair[] = [
     caseCitation: 'In Re: Article 370 of the Constitution of India (2023 INSC 1058)',
     benchMembers: 'CJI D.Y. Chandrachud, Justices Sanjay Kishan Kaul, Sanjiv Khanna, B.R. Gavai, Surya Kant (Unanimous)',
     relatedArticleOrAct: 'Article 370, Article 356, Article 368, Article 3, Instrument of Accession',
-    summary: 'The Constitution Bench unanimously held that Article 370 was a temporary transitional provision. Upon signing the Instrument of Accession, Jammu & Kashmir retained no internal sovereignty. The President had the power to issue Constitutional Order 272 and 273. The Court directed the restoration of statehood to J&K as expeditiously as possible and the holding of legislative assembly elections.',
+    summary: 'The Constitution Bench unanimously held that Article 370 was a temporary transitional provision. Upon signing the Instrument of Accession, Jammu & Kashmir retained no internal sovereignty. The President had the power to issue Constitutional Orders 272 and 273. The Court directed restoration of statehood as expeditiously as possible.',
     summaryHi: 'संविधान पीठ ने माना कि अनुच्छेद 370 एक अस्थायी प्रावधान था और विलय पत्र पर हस्ताक्षर के बाद जम्मू-कश्मीर के पास कोई आंतरिक संप्रभुता नहीं बची थी।',
     legalRelevance: 'Constitutional architecture of asymmetric federalism, presidential powers under Article 356, and state reorganization under Article 3.',
     legalRelevanceHi: 'असममित संघवाद, अनुच्छेद 356 के तहत राष्ट्रपति की शक्तियां और अनुच्छेद 3 के तहत राज्यों का पुनर्गठन।',
     exam: ['CLAT', 'AILET'],
     source: 'Supreme Court Reports',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   }
 ];

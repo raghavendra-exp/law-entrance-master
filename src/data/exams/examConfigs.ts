@@ -14,10 +14,11 @@ export const EXAM_CONFIGS: Record<string, ExamConfig> = {
     officialAuthority: 'Consortium of National Law Universities',
     officialWebsite: 'https://consortiumofnlus.ac.in',
     brochureUrl: 'https://consortiumofnlus.ac.in/clat-2027/',
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     keyHighlights: [
+      'CLAT 2027 Exam Date: Sunday, December 6, 2026 (2:00 PM – 4:00 PM IST; PwD till 4:40 PM)',
       '120 Multiple Choice Questions (reduced from 150 since CLAT 2024)',
-      'Total duration is 2 hours (120 minutes)',
+      'Total duration is 2 hours (120 minutes) in Offline Pen & Paper (OMR) mode',
       '+1 mark for each correct answer; -0.25 marks for each wrong answer',
       'Completely passage-based examination (passages of ~450 words each)',
       'No prior legal knowledge is required for Legal Reasoning section',
@@ -70,13 +71,14 @@ export const EXAM_CONFIGS: Record<string, ExamConfig> = {
     officialAuthority: 'Consortium of National Law Universities',
     officialWebsite: 'https://consortiumofnlus.ac.in',
     brochureUrl: 'https://consortiumofnlus.ac.in/clat-2027/',
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     keyHighlights: [
+      'CLAT 2027 PG Exam Date: Sunday, December 6, 2026 (2:00 PM – 4:00 PM IST)',
       '120 Multiple Choice Questions testing LL.B. curriculum',
       'Passage-based questions from primary legal materials (statutes, landmark rulings, judgments)',
       'Duration is 2 hours (120 minutes)',
       '+1 mark for each correct answer; -0.25 marks for each wrong answer',
-      'Major weightage on Constitutional Law, Jurisprudence, and core statutory subjects'
+      'Major weightage on Constitutional Law, Jurisprudence, and core statutory subjects (including BNS/BNSS/BSA)'
     ],
     sections: [
       {
@@ -113,15 +115,15 @@ export const EXAM_CONFIGS: Record<string, ExamConfig> = {
     officialAuthority: 'National Law University, Delhi (NLU Delhi)',
     officialWebsite: 'https://nationallawuniversitydelhi.in',
     brochureUrl: 'https://nationallawuniversitydelhi.in',
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     keyHighlights: [
-      '150 Multiple Choice Questions across 3 sections',
+      'AILET 2027 Exam Date: Sunday, December 13, 2026 (2:00 PM – 4:00 PM IST)',
+      '150 Multiple Choice Questions across 3 sections for B.A. LL.B. (Hons.)',
       'Section A: English Language (50 marks, 50 questions)',
       'Section B: Current Affairs & General Knowledge (30 marks, 30 questions)',
       'Section C: Logical Reasoning (70 marks, 70 questions)',
-      'Note: Legal principles may be used in Section C to test logical aptitude, but no technical legal knowledge is required',
-      'No separate Mathematics/Quantitative section',
-      'No separate Legal Aptitude section'
+      'Tie-Breaking Rule: 1) Higher marks in Logical Reasoning, 2) Higher age, 3) Computerised draw of lots',
+      'No separate Mathematics/Quantitative or standalone Legal Aptitude section'
     ],
     sections: [
       {
@@ -158,11 +160,12 @@ export const EXAM_CONFIGS: Record<string, ExamConfig> = {
     officialAuthority: 'National Law University, Delhi (NLU Delhi)',
     officialWebsite: 'https://nationallawuniversitydelhi.in',
     brochureUrl: 'https://nationallawuniversitydelhi.in',
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     keyHighlights: [
+      'AILET 2027 PG Exam Date: Sunday, December 13, 2026 (2:00 PM – 4:00 PM IST)',
       '100 Multiple Choice Questions for LL.M. admission',
-      '100 marks total in 120 minutes',
-      '+1 mark for correct; -0.25 mark for incorrect',
+      '100 marks total in 120 minutes; +1 mark for correct, -0.25 mark for incorrect',
+      'Tie-Breaking Rule (PG): Candidate higher in age, followed by computerised draw of lots',
       'Covers core LLB subjects with strong emphasis on Constitutional Law and Criminal Law'
     ],
     sections: [
@@ -198,9 +201,16 @@ export const EXAM_COMPARISON_DATA: ExamComparisonRow[] = [
     ailet: 'National Law University, Delhi (NLU Delhi)'
   },
   {
+    parameter: 'CLAT & AILET 2027 Exam Dates',
+    parameterHi: 'CLAT एवं AILET 2027 परीक्षा तिथियाँ',
+    clat: 'December 6, 2026 (2:00 PM – 4:00 PM IST)',
+    ailet: 'December 13, 2026 (2:00 PM – 4:00 PM IST)',
+    highlight: true
+  },
+  {
     parameter: 'Scope of Admission',
     parameterHi: 'प्रवेश का दायरा',
-    clat: '26 Participating NLUs across India + other affiliated colleges',
+    clat: '26 Participating Consortium Member Institutions across India',
     ailet: 'Exclusively for National Law University, Delhi (NLU Delhi)',
     highlight: true
   },
@@ -237,6 +247,12 @@ export const EXAM_COMPARISON_DATA: ExamComparisonRow[] = [
     ailet: '+1 for correct, -0.25 for incorrect, 0 for unattempted'
   },
   {
+    parameter: 'Tie-Breaking Rule (UG)',
+    parameterHi: 'टाई-ब्रेकिंग नियम (UG)',
+    clat: '1) Higher Legal Reasoning marks, 2) Higher age, 3) Draw of lots',
+    ailet: '1) Higher Logical Reasoning marks, 2) Higher age, 3) Draw of lots'
+  },
+  {
     parameter: 'Number of Sections',
     parameterHi: 'खंडों की संख्या',
     clat: '5 Sections (English, CA/GK, Legal, Logical, Quant)',
@@ -263,21 +279,9 @@ export const EXAM_COMPARISON_DATA: ExamComparisonRow[] = [
     ailet: 'Mix of passage-based reading comprehension and standalone MCQs'
   },
   {
-    parameter: 'Negative Marking Penalty',
-    parameterHi: 'नकारात्मक अंकन',
-    clat: '25% (0.25 mark deducted per wrong answer)',
-    ailet: '25% (0.25 mark deducted per wrong answer)'
-  },
-  {
     parameter: 'Exam Mode',
     parameterHi: 'परीक्षा माध्यम',
     clat: 'Offline Pen & Paper (OMR sheet)',
     ailet: 'Offline Pen & Paper (OMR sheet)'
-  },
-  {
-    parameter: 'Typical Exam Date',
-    parameterHi: 'सामान्य परीक्षा तिथि',
-    clat: 'First Sunday of December (for next academic year)',
-    ailet: 'Second Sunday of December (one week after CLAT)'
   }
 ];

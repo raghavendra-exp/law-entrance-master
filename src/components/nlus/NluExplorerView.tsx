@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useApp } from '../../hooks/useAppContext';
 import { NLU_DATABASE } from '../../data/nlus/nluData';
 import { NLUInfo } from '../../types';
@@ -17,11 +17,18 @@ import {
 } from 'lucide-react';
 
 export const NluExplorerView: React.FC = () => {
-  const { lang, exam } = useApp();
+  const { lang, viewPayload } = useApp();
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedTier, setSelectedTier] = useState<string>('ALL');
   const [selectedExam, setSelectedExam] = useState<string>('ALL');
   const [selectedNluForModal, setSelectedNluForModal] = useState<NLUInfo | null>(null);
+
+  useEffect(() => {
+    if (viewPayload?.nluId) {
+      const found = NLU_DATABASE.find((n) => n.id === viewPayload.nluId);
+      if (found) setSelectedNluForModal(found);
+    }
+  }, [viewPayload]);
 
   // Compare mode: up to 3 NLUs
   const [compareIds, setCompareIds] = useState<string[]>([]);

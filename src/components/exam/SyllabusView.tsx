@@ -1,15 +1,33 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useApp } from '../../hooks/useAppContext';
 import { OFFICIAL_SYLLABUS } from '../../data/syllabus/syllabusData';
 import { Award, ChevronDown, ChevronRight, CheckCircle2, ArrowRight, BookOpen, Sparkles } from 'lucide-react';
 
+const VIEW_TO_SECTION_ID: Record<string, string> = {
+  'syllabus-english': 'syl-clat-english',
+  'syllabus-ca': 'syl-clat-ca-gk',
+  'syllabus-legal': 'syl-clat-legal-reasoning',
+  'syllabus-logical': 'syl-clat-logical-reasoning',
+  'syllabus-quant': 'syl-clat-quant'
+};
+
 export const SyllabusView: React.FC = () => {
-  const { lang, setCurrentView, setBreadcrumbs, exam } = useApp();
-  const [selectedSectionId, setSelectedSectionId] = useState<string>(OFFICIAL_SYLLABUS[0].id);
+  const { lang, setCurrentView, setBreadcrumbs, currentView, program } = useApp();
+  const [selectedSectionId, setSelectedSectionId] = useState<string>(
+    VIEW_TO_SECTION_ID[currentView] || (program === 'PG' ? 'syl-pg-law-master' : OFFICIAL_SYLLABUS[0].id)
+  );
   const [expandedTopics, setExpandedTopics] = useState<Record<string, boolean>>({
     'eng-reading-comp': true,
     'legal-principle-fact': true
   });
+
+  useEffect(() => {
+    if (VIEW_TO_SECTION_ID[currentView]) {
+      setSelectedSectionId(VIEW_TO_SECTION_ID[currentView]);
+    } else if (currentView === 'syllabus' && program === 'PG') {
+      setSelectedSectionId('syl-pg-law-master');
+    }
+  }, [currentView, program]);
 
   const toggleTopic = (id: string) => {
     setExpandedTopics((prev) => ({ ...prev, [id]: !prev[id] }));

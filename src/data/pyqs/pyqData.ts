@@ -19,6 +19,59 @@ export interface PyqPaperSummary {
 
 export const PYQ_PAPERS_CATALOG: PyqPaperSummary[] = [
   {
+    id: 'pyq-clat-ug-2026',
+    exam: 'CLAT',
+    program: 'UG',
+    year: 2026,
+    totalQuestions: 120,
+    totalMarks: 120,
+    durationMinutes: 120,
+    officialPaperAvailable: true,
+    sections: [
+      { sectionName: 'English Language', questionsCount: 24 },
+      { sectionName: 'Current Affairs & GK', questionsCount: 28 },
+      { sectionName: 'Legal Reasoning', questionsCount: 32 },
+      { sectionName: 'Logical Reasoning', questionsCount: 24 },
+      { sectionName: 'Quantitative Techniques', questionsCount: 12 }
+    ],
+    notableHighlights: 'Conducted in December 2025. Retained the 120-MCQ comprehension format; Logical Reasoning acted as the decisive rank differentiator while Current Affairs rewarded careful passage cross-referencing.',
+    officialDownloadNote: 'Available on Consortium of NLUs Official Examination Archive'
+  },
+  {
+    id: 'pyq-ailet-ug-2026',
+    exam: 'AILET',
+    program: 'UG',
+    year: 2026,
+    totalQuestions: 150,
+    totalMarks: 150,
+    durationMinutes: 120,
+    officialPaperAvailable: true,
+    sections: [
+      { sectionName: 'English Language', questionsCount: 50 },
+      { sectionName: 'Current Affairs & GK', questionsCount: 30 },
+      { sectionName: 'Logical Reasoning', questionsCount: 70 }
+    ],
+    notableHighlights: 'Conducted by NLU Delhi on December 14, 2025. Featured 6 comprehension passages in English, unconventional static & cultural GK in Section B, and dense critical/analytical logic in Section C.',
+    officialDownloadNote: 'NLU Delhi Official Examination Archive'
+  },
+  {
+    id: 'pyq-clat-pg-2026',
+    exam: 'CLAT',
+    program: 'PG',
+    year: 2026,
+    totalQuestions: 120,
+    totalMarks: 120,
+    durationMinutes: 120,
+    officialPaperAvailable: true,
+    sections: [
+      { sectionName: 'Constitutional Law', questionsCount: 48 },
+      { sectionName: 'Jurisprudence & Legal Theory', questionsCount: 24 },
+      { sectionName: 'BNS/Criminal, Contracts & International Law', questionsCount: 48 }
+    ],
+    notableHighlights: 'Tested Constitution Bench excerpts on federalism, arbitration award modification, environmental rights, and transitions under BNS/BNSS/BSA.',
+    officialDownloadNote: 'Consortium of NLUs Official PG Archive'
+  },
+  {
     id: 'pyq-clat-ug-2025',
     exam: 'CLAT',
     program: 'UG',
@@ -36,6 +89,23 @@ export const PYQ_PAPERS_CATALOG: PyqPaperSummary[] = [
     ],
     notableHighlights: 'Featured passages on Supreme Court sub-classification ruling, environmental fundamental rights, international humanitarian law, and economic data caselets.',
     officialDownloadNote: 'Available on Consortium of NLUs Candidate Portal & Official Archives'
+  },
+  {
+    id: 'pyq-ailet-ug-2025',
+    exam: 'AILET',
+    program: 'UG',
+    year: 2025,
+    totalQuestions: 150,
+    totalMarks: 150,
+    durationMinutes: 120,
+    officialPaperAvailable: true,
+    sections: [
+      { sectionName: 'English Language', questionsCount: 50 },
+      { sectionName: 'Current Affairs & GK', questionsCount: 30 },
+      { sectionName: 'Logical Reasoning', questionsCount: 70 }
+    ],
+    notableHighlights: 'Extensive Section C containing 70 questions blending critical reasoning, principle-based deductions, and complex seating arrangement puzzles.',
+    officialDownloadNote: 'NLU Delhi Official Examination Archive'
   },
   {
     id: 'pyq-clat-ug-2024',
@@ -57,6 +127,23 @@ export const PYQ_PAPERS_CATALOG: PyqPaperSummary[] = [
     officialDownloadNote: 'Verified Consortium of NLUs Master Question Booklet with Final Answer Key'
   },
   {
+    id: 'pyq-ailet-ug-2024',
+    exam: 'AILET',
+    program: 'UG',
+    year: 2024,
+    totalQuestions: 150,
+    totalMarks: 150,
+    durationMinutes: 120,
+    officialPaperAvailable: true,
+    sections: [
+      { sectionName: 'English Language', questionsCount: 50 },
+      { sectionName: 'Current Affairs & GK', questionsCount: 30 },
+      { sectionName: 'Logical Reasoning', questionsCount: 70 }
+    ],
+    notableHighlights: 'Section C tested syllogistic logic and fact-principle reasoning without requiring prior legal doctrine. GK balanced international treaties and constitutional developments.',
+    officialDownloadNote: 'NLU Delhi Master Question Booklet'
+  },
+  {
     id: 'pyq-clat-ug-2023',
     exam: 'CLAT',
     program: 'UG',
@@ -74,40 +161,6 @@ export const PYQ_PAPERS_CATALOG: PyqPaperSummary[] = [
     ],
     notableHighlights: 'Legacy 150-question format. Tested reading speed endurance with lengthy legal reasoning passages on surrogacy, electoral law, and consumer protection.',
     officialDownloadNote: 'Verified Consortium of NLUs Master Paper'
-  },
-  {
-    id: 'pyq-ailet-ug-2025',
-    exam: 'AILET',
-    program: 'UG',
-    year: 2025,
-    totalQuestions: 150,
-    totalMarks: 150,
-    durationMinutes: 120,
-    officialPaperAvailable: true,
-    sections: [
-      { sectionName: 'English Language', questionsCount: 50 },
-      { sectionName: 'Current Affairs & GK', questionsCount: 30 },
-      { sectionName: 'Logical Reasoning', questionsCount: 70 }
-    ],
-    notableHighlights: 'Extensive Section C containing 70 questions blending critical reasoning, principle-based deductions, and complex seating arrangement puzzles.',
-    officialDownloadNote: 'NLU Delhi Official Examination Archive'
-  },
-  {
-    id: 'pyq-ailet-ug-2024',
-    exam: 'AILET',
-    program: 'UG',
-    year: 2024,
-    totalQuestions: 150,
-    totalMarks: 150,
-    durationMinutes: 120,
-    officialPaperAvailable: true,
-    sections: [
-      { sectionName: 'English Language', questionsCount: 50 },
-      { sectionName: 'Current Affairs & GK', questionsCount: 30 },
-      { sectionName: 'Logical Reasoning', questionsCount: 70 }
-    ],
-    notableHighlights: 'Section C tested syllogistic logic and fact-principle reasoning without requiring prior legal doctrine. GK balanced international treaties and constitutional developments.',
-    officialDownloadNote: 'NLU Delhi Master Question Booklet'
   },
   {
     id: 'pyq-clat-pg-2024',
@@ -144,7 +197,7 @@ export const PYQ_ANALYTICS_DATA: PyqTrendMetric[] = [
     exam: 'CLAT',
     appearanceFrequency: 'Very High',
     averageQuestionsPerPaper: '12–15 questions',
-    historicalTrendNotes: 'Appears in every single CLAT paper since the 2020 passage pattern overhaul. Emphasizes Fundamental Rights, Judicial Review, and Environmental Jurisprudence.'
+    historicalTrendNotes: 'Appears in every single CLAT paper since the 2020 passage pattern overhaul (including 2024–2026 120-MCQ cycles). Emphasizes Fundamental Rights, Judicial Review, and Environmental Jurisprudence.'
   },
   {
     topic: 'Torts & Civil Liability (Negligence, Strict & Absolute Liability)',
@@ -160,7 +213,7 @@ export const PYQ_ANALYTICS_DATA: PyqTrendMetric[] = [
     exam: 'CLAT',
     appearanceFrequency: 'Very High',
     averageQuestionsPerPaper: '8–10 questions',
-    historicalTrendNotes: 'Central component of CLAT LR passages. Requires identifying unstated premises and counteracting author bias.'
+    historicalTrendNotes: 'Central component of CLAT LR passages (acted as the decisive differentiator in CLAT 2026). Requires identifying unstated premises and counteracting author bias.'
   },
   {
     topic: 'Analytical Puzzles & Seating Arrangements',
@@ -168,7 +221,7 @@ export const PYQ_ANALYTICS_DATA: PyqTrendMetric[] = [
     exam: 'AILET',
     appearanceFrequency: 'High',
     averageQuestionsPerPaper: '15–20 questions',
-    historicalTrendNotes: 'Exclusive hallmark of AILET Section C. Tests fast spatial and sequential constraint tracking under time pressure.'
+    historicalTrendNotes: 'Exclusive hallmark of AILET Section C. Tests fast spatial and sequential constraint tracking under 48-second pacing.'
   },
   {
     topic: 'Caselet Tabular Data Interpretation',

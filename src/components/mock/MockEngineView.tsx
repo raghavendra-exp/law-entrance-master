@@ -64,29 +64,38 @@ export const MockEngineView: React.FC = () => {
     }
   }, [selectedMock, activeSection]);
 
+  // Sync default selected mock when global exam changes in setup mode
+  useEffect(() => {
+    if (testState === 'setup') {
+      const nextDefault = MOCK_TESTS_CONFIGS.find((m) => m.exam === exam) || MOCK_TESTS_CONFIGS[0];
+      setSelectedMock(nextDefault);
+    }
+  }, [exam, testState]);
+
   // Timer countdown
   useEffect(() => {
-    let interval: any = null;
-    if (testState === 'active' && secondsRemaining > 0) {
-      interval = setInterval(() => {
-        setSecondsRemaining((prev) => {
-          if (prev <= 1) {
-            handleAutoSubmit();
-            return 0;
-          }
-          return prev - 1;
-        });
-      }, 1000);
-    }
+    if (testState !== 'active') return;
+    const interval = setInterval(() => {
+      setSecondsRemaining((prev) => (prev <= 1 ? 0 : prev - 1));
+    }, 1000);
     return () => clearInterval(interval);
+  }, [testState]);
+
+  // Auto-submit when timer hits zero
+  useEffect(() => {
+    if (testState === 'active' && secondsRemaining === 0) {
+      processSubmission();
+    }
   }, [testState, secondsRemaining]);
 
-  const handleStartTest = () => {
+  const handleStartTest = (targetMock: MockTestConfig = selectedMock) => {
+    setSelectedMock(targetMock);
     setUserAnswers({});
     setMarkedForReview({});
     setVisitedQuestions({ 0: true });
     setActiveQuestionIndex(0);
-    setSecondsRemaining(selectedMock.durationMinutes * 60);
+    setActiveSection(targetMock.sections[0]?.name || '');
+    setSecondsRemaining(targetMock.durationMinutes * 60);
     setTestState('active');
   };
 
@@ -112,10 +121,6 @@ export const MockEngineView: React.FC = () => {
   const handleJumpToQuestion = (idx: number) => {
     setActiveQuestionIndex(idx);
     setVisitedQuestions((prev) => ({ ...prev, [idx]: true }));
-  };
-
-  const handleAutoSubmit = () => {
-    processSubmission();
   };
 
   const processSubmission = () => {
@@ -279,7 +284,7 @@ export const MockEngineView: React.FC = () => {
                   </div>
 
                   <button
-                    onClick={(e) => { e.stopPropagation(); setSelectedMock(m); handleStartTest(); }}
+                    onClick={(e) => { e.stopPropagation(); handleStartTest(m); }}
                     className="w-full py-2 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white flex items-center justify-center gap-1.5 shadow-sm transition-colors"
                   >
                     <Play className="w-3.5 h-3.5" />
@@ -341,6 +346,18 @@ export const MockEngineView: React.FC = () => {
                   +1.00 / -{selectedMock.negativeMark}
                 </span>
               </div>
+
+              {/* Passage (If available) */}
+              {currentQ.passage && (
+                <div className="p-4 rounded-xl bg-amber-50/50 dark:bg-amber-950/20 border border-amber-200/70 dark:border-amber-900/50 text-xs space-y-1 max-h-56 overflow-y-auto">
+                  <strong className="text-amber-700 dark:text-amber-300 uppercase text-[10px] block font-bold">
+                    Passage Stimulus:
+                  </strong>
+                  <p className="text-slate-800 dark:text-slate-200 leading-relaxed whitespace-pre-line">
+                    {currentQ.passage}
+                  </p>
+                </div>
+              )}
 
               {/* Principle / Passage */}
               {currentQ.principle && (

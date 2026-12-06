@@ -3,6 +3,7 @@ import { useApp } from '../../hooks/useAppContext';
 import { QUESTION_BANK } from '../../data/questions/questionBank';
 import { NLU_DATABASE } from '../../data/nlus/nluData';
 import { LEGAL_CURRENT_AFFAIRS } from '../../data/legal/legalCurrentAffairs';
+import { NOTIFICATION_TIMELINE } from '../../data/updates/notificationTracker';
 import { 
   Scale, 
   BookOpen, 
@@ -17,7 +18,8 @@ import {
   CheckCircle2, 
   Sparkles,
   Compass,
-  FileSpreadsheet
+  FileSpreadsheet,
+  Calendar
 } from 'lucide-react';
 
 export const HomeDashboard: React.FC = () => {
@@ -32,9 +34,42 @@ export const HomeDashboard: React.FC = () => {
   };
 
   const featuredJudicialAffair = LEGAL_CURRENT_AFFAIRS[0];
+  const activeNotices = NOTIFICATION_TIMELINE.filter((n) => n.status === 'active');
 
   return (
     <div className="space-y-8 animate-fade-in pb-16">
+      {/* Live Exam Cycle Alert Strip */}
+      <div
+        onClick={() => handleNav('notifications', 'Notification Tracker', 'अधिसूचना ट्रैकर')}
+        className="bg-gradient-to-r from-amber-50 via-orange-50 to-indigo-50 dark:from-amber-950/50 dark:via-slate-900 dark:to-indigo-950/50 border border-amber-200 dark:border-amber-800/60 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 cursor-pointer hover:border-amber-400 transition-all shadow-xs"
+      >
+        <div className="flex items-start sm:items-center gap-3">
+          <div className="w-9 h-9 rounded-xl bg-amber-100 dark:bg-amber-900/60 text-amber-700 dark:text-amber-300 flex items-center justify-center shrink-0">
+            <Calendar className="w-4 h-4" />
+          </div>
+          <div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="px-2 py-0.5 rounded-full text-[10px] font-black uppercase bg-amber-600 text-white">
+                2027 Cycle Live
+              </span>
+              <span className="text-xs font-bold text-slate-900 dark:text-white">
+                {lang === 'hi'
+                  ? 'CLAT 2027 संपन्न (6 दिसंबर 2026) • AILET 2027: 13 दिसंबर 2026 (2–4 PM)'
+                  : 'CLAT 2027 Held Dec 6, 2026 • AILET 2027: Dec 13, 2026 (2–4 PM IST)'}
+              </span>
+            </div>
+            <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
+              {activeNotices.length > 0
+                ? (lang === 'hi' ? activeNotices[0].stageNameHi : `${activeNotices[0].stageName} — ${activeNotices[0].scheduledDate}`)
+                : 'Track official answer keys, objections, results & NLU counselling stages.'}
+            </p>
+          </div>
+        </div>
+        <span className="text-xs font-bold text-amber-700 dark:text-amber-300 flex items-center gap-1 shrink-0">
+          <span>{lang === 'hi' ? 'आधिकारिक समयरेखा देखें' : 'Official Lifecycle'}</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </span>
+      </div>
       {/* Hero Header */}
       <div className="bg-gradient-to-br from-indigo-950 via-slate-900 to-purple-950 text-white rounded-3xl p-6 md:p-10 shadow-2xl relative overflow-hidden border border-indigo-900/50">
         <div className="absolute right-0 bottom-0 opacity-10 pointer-events-none overflow-hidden max-w-full">
@@ -285,7 +320,9 @@ export const HomeDashboard: React.FC = () => {
             </h3>
           </div>
           <span className="text-xs font-bold text-indigo-600 dark:text-indigo-400 cursor-pointer hover:underline" onClick={() => handleNav('legal-affairs', 'Legal Affairs', 'विधिक मामले')}>
-            View All 8+ Landmark Verdicts →
+            {lang === 'hi'
+              ? `सभी ${LEGAL_CURRENT_AFFAIRS.length} प्रमुख निर्णय देखें →`
+              : `View All ${LEGAL_CURRENT_AFFAIRS.length} Landmark Verdicts →`}
           </span>
         </div>
 

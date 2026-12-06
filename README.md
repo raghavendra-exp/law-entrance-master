@@ -21,13 +21,13 @@ $$\text{SYLLABUS} \longrightarrow \text{CONCEPT} \longrightarrow \text{BOOKS} \l
 ## ⚡ Core Features & Capabilities
 
 ### 1. 2027 Official Exam Architecture
-* **CLAT 2027 UG**: 120 Questions • 120 Marks • 120 Minutes • -0.25 Negative Marking • Offline Pen & Paper (OMR).
+* **CLAT 2027 UG (December 6, 2026 • 2:00 PM – 4:00 PM IST)**: 120 Questions • 120 Marks • 120 Minutes • -0.25 Negative Marking • Offline Pen & Paper (OMR).
   * English Language (22–26 Q, ~20%)
   * Current Affairs & General Knowledge (28–32 Q, ~25%)
   * Legal Reasoning (28–32 Q, ~25% — *No prior legal knowledge required; passage-based principle-fact application*)
   * Logical Reasoning (22–26 Q, ~20%)
   * Quantitative Techniques (10–14 Q, ~10% — *Class 10 standard data interpretation*)
-* **AILET 2027 UG**: 150 Questions • 150 Marks • 120 Minutes • -0.25 Negative Marking • Speed-intensive (~48s per question).
+* **AILET 2027 UG (December 13, 2026 • 2:00 PM – 4:00 PM IST)**: 150 Questions • 150 Marks • 120 Minutes • -0.25 Negative Marking • Speed-intensive (~48s per question).
   * Section A: English Language (50 Q, 50 Marks)
   * Section B: Current Affairs & General Knowledge (30 Q, 30 Marks)
   * Section C: Logical Reasoning (70 Q, 70 Marks — *incorporates legal reasoning aptitude*)
@@ -48,7 +48,7 @@ $$\text{SYLLABUS} \longrightarrow \text{CONCEPT} \longrightarrow \text{BOOKS} \l
 * **Rapid-Fire Speed Lab**: Real-time timer challenge training for AILET's 48-second cadence.
 
 ### 3. Legal & Constitutional Knowledge Hub
-* **Landmark Supreme Court Judgments**: 7-Judge & 5-Judge Constitution Bench verdicts (e.g., SC/ST sub-classification 2024, BNS/BNSS/BSA transition, Electoral Bonds invalidation, Right against adverse climate effects under Arts 21 & 14, Arbitration unstamped agreements, DPDP Act 2023, Article 370 abrogation).
+* **Landmark Supreme Court Judgments (2023–2026)**: Presidential Reference on Articles 200 & 201 (2025), *Gayatri Balasamy* arbitral award modification (2025), *Dr. Jaya Thakur* menstrual health right under Art. 21 (2026), *Sanofi India* corporate mens rea (2026), Waqf (Amendment) Act / UMEED (2025), DPDP Rules (2025), 53rd CJI Justice Surya Kant, SC/ST sub-classification (2024), BNS/BNSS/BSA transition, Electoral Bonds, Climate Change right under Arts. 21 & 14, Arbitration stamping, and Article 370.
 * **Indian Constitution Master**: Interactive explorer covering Preamble, Articles 14–18 (Equality), Articles 19–22 (Freedoms), DPSPs, Fundamental Duties, Writs (Arts 32 & 226), and the Basic Structure Doctrine.
 * **Legal Maxims Master (50+ Latin Maxims)**: Phonetics, literal English translations, Hindi definitions, landmark case laws, and sample questions.
 * **Important Legal Terms & Writs**: Procedural, criminal, tort, contract, and constitutional jurisprudence dictionary.
