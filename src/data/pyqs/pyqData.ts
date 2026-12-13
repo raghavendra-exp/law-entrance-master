@@ -19,6 +19,25 @@ export interface PyqPaperSummary {
 
 export const PYQ_PAPERS_CATALOG: PyqPaperSummary[] = [
   {
+    id: 'pyq-clat-ug-2027',
+    exam: 'CLAT',
+    program: 'UG',
+    year: 2027,
+    totalQuestions: 120,
+    totalMarks: 120,
+    durationMinutes: 120,
+    officialPaperAvailable: true,
+    sections: [
+      { sectionName: 'English Language', questionsCount: 24 },
+      { sectionName: 'Current Affairs & GK', questionsCount: 28 },
+      { sectionName: 'Legal Reasoning', questionsCount: 32 },
+      { sectionName: 'Logical Reasoning', questionsCount: 24 },
+      { sectionName: 'Quantitative Techniques', questionsCount: 12 }
+    ],
+    notableHighlights: 'Conducted Dec 6, 2026 (Provisional Key Dec 9, Objections till Dec 11). Easy-to-Moderate overall: English covered equality/equity & Shakespeare; CA/GK featured Presidential Reference, Strait of Hormuz, SIR of electoral rolls & Sarnath; Legal tested principle-fact mapping; Quant DI sets were the trickiest section.',
+    officialDownloadNote: 'Consortium of NLUs Candidate Portal (Sets A–D & Provisional Answer Key)'
+  },
+  {
     id: 'pyq-clat-ug-2026',
     exam: 'CLAT',
     program: 'UG',

@@ -54,14 +54,14 @@ export const HomeDashboard: React.FC = () => {
               </span>
               <span className="text-xs font-bold text-slate-900 dark:text-white">
                 {lang === 'hi'
-                  ? 'CLAT 2027 संपन्न (6 दिसंबर 2026) • AILET 2027: 13 दिसंबर 2026 (2–4 PM)'
-                  : 'CLAT 2027 Held Dec 6, 2026 • AILET 2027: Dec 13, 2026 (2–4 PM IST)'}
+                  ? 'CLAT 2027 परिणाम शीघ्र (13–16 दिसंबर) • AILET 2027 परीक्षा दिवस: 13 दिसंबर 2026 (2–4 PM)'
+                  : 'CLAT 2027 Results Awaited (Dec 13–16) • AILET 2027 Exam Day: Dec 13, 2026 (2–4 PM)'}
               </span>
             </div>
             <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
               {activeNotices.length > 0
                 ? (lang === 'hi' ? activeNotices[0].stageNameHi : `${activeNotices[0].stageName} — ${activeNotices[0].scheduledDate}`)
-                : 'Track official answer keys, objections, results & NLU counselling stages.'}
+                : 'Track official answer keys, results & NLU counselling stages.'}
             </p>
           </div>
         </div>

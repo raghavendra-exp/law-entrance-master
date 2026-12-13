@@ -17,7 +17,7 @@ export interface ExamEventTracker {
 }
 
 export const NOTIFICATION_TIMELINE: ExamEventTracker[] = [
-  // CLAT 2027 Timeline (Current Cycle: Dec 6, 2026)
+  // CLAT 2027 Timeline (Updated: Dec 12, 2026)
   {
     id: 'clat-notif-01',
     exam: 'CLAT',
@@ -76,14 +76,12 @@ export const NOTIFICATION_TIMELINE: ExamEventTracker[] = [
     academicYear: '2027',
     stageName: 'Provisional Answer Key & Objections Window',
     stageNameHi: 'अनंतिम उत्तर कुंजी एवं आपत्ति विंडो',
-    status: 'active',
-    scheduledDate: 'Expected Tentatively ~December 9, 2026',
+    status: 'completed',
+    scheduledDate: 'December 9 (10:00 AM) – December 11, 2026 (10:00 AM)',
     officialSource: 'Consortium Grievance Portal',
     officialUrl: 'https://consortiumofnlus.ac.in',
-    summary: 'Following the December 6 exam, the Consortium releases the Provisional Answer Key (Sets A, B, C, D) and master question booklet, along with an online objection portal (typically Rs 500 per question objection).',
-    summaryHi: '6 दिसंबर की परीक्षा के पश्चात कंसोर्टियम द्वारा अनंतिम उत्तर कुंजी (सेट A, B, C, D) एवं आपत्ति पोर्टल जारी किया जाता है।',
-    actionRequired: 'Check consortiumofnlus.ac.in candidate login for the official provisional answer key release and objection deadline.',
-    actionRequiredHi: 'अनंतिम उत्तर कुंजी और आपत्ति समयसीमा के लिए consortiumofnlus.ac.in पर लॉग इन जांचें।'
+    summary: 'Provisional Answer Key (Sets A, B, C, D) released on December 9, 2026 at 10:00 AM. Online objection portal remained open until December 11, 2026 (10:00 AM) at Rs 500 per question.',
+    summaryHi: '9 दिसंबर 2026 (सुबह 10:00 बजे) को अनंतिम उत्तर कुंजी (सेट A, B, C, D) जारी हुई और 11 दिसंबर (सुबह 10:00 बजे) तक ₹500 प्रति प्रश्न शुल्क के साथ आपत्तियां आमंत्रित रहीं।'
   },
   {
     id: 'clat-notif-07',
@@ -91,12 +89,14 @@ export const NOTIFICATION_TIMELINE: ExamEventTracker[] = [
     academicYear: '2027',
     stageName: 'Final Answer Key & Declaration of Results (AIR)',
     stageNameHi: 'अंतिम उत्तर कुंजी एवं परीक्षा परिणाम (AIR) घोषणा',
-    status: 'upcoming',
-    scheduledDate: 'Mid December 2026',
+    status: 'active',
+    scheduledDate: 'Mid December 2026 (Expected Dec 13–16, 2026)',
     officialSource: 'Consortium of NLUs',
     officialUrl: 'https://consortiumofnlus.ac.in',
-    summary: 'Publication of final answer key, scorecards, All India Ranks (AIR), category merit lists, and invitations for centralized counselling.',
-    summaryHi: 'अंतिम अंक, ऑल इंडिया रैंक और काउंसलिंग आमंत्रण जारी।'
+    summary: 'Following review of candidate objections submitted up to Dec 11, the Consortium is set to publish the final answer key, scorecards, All India Ranks (AIR), and counselling invitations.',
+    summaryHi: '11 दिसंबर तक प्राप्त आपत्तियों की समीक्षा के पश्चात कंसोर्टियम द्वारा अंतिम उत्तर कुंजी, स्कोरकार्ड और ऑल इंडिया रैंक (AIR) जारी की जानी है।',
+    actionRequired: 'Keep your Consortium login credentials ready at consortiumofnlus.ac.in to download your final scorecard and rank letter.',
+    actionRequiredHi: 'अपना स्कोरकार्ड और रैंक डाउनलोड करने के लिए consortiumofnlus.ac.in पर लॉग इन विवरण तैयार रखें।'
   },
   {
     id: 'clat-notif-08',
@@ -112,7 +112,7 @@ export const NOTIFICATION_TIMELINE: ExamEventTracker[] = [
     summaryHi: 'मेरिट और वरीयता के आधार पर 5 चरणों में फ्रीज, फ्लोट या एग्जिट द्वारा सीट आवंटन।'
   },
 
-  // AILET 2027 Timeline
+  // AILET 2027 Timeline (Exam Tomorrow: Dec 13, 2026)
   {
     id: 'ailet-notif-01',
     exam: 'AILET',
@@ -132,29 +132,27 @@ export const NOTIFICATION_TIMELINE: ExamEventTracker[] = [
     academicYear: '2027',
     stageName: 'AILET 2027 Admit Card Release & Download Window',
     stageNameHi: 'AILET 2027 प्रवेश पत्र जारी एवं डाउनलोड',
-    status: 'active',
-    scheduledDate: 'November 24 – December 6/13, 2026',
+    status: 'completed',
+    scheduledDate: 'Released November 24, 2026',
     officialSource: 'NLU Delhi Examination Portal',
     officialUrl: 'https://nationallawuniversitydelhi.in',
-    summary: 'AILET 2027 Admit Cards released on November 24, 2026 (preponed from Nov 30). Candidates must download and verify test center particulars before exam day.',
-    summaryHi: '24 नवंबर 2026 को प्रवेश पत्र जारी। परीक्षा दिवस से पूर्व हॉल टिकट डाउनलोड एवं जांच सुनिश्चित करें।',
-    actionRequired: 'Log in to the NLU Delhi admission portal immediately to download and print your AILET 2027 Hall Ticket.',
-    actionRequiredHi: 'एनएलयू दिल्ली पोर्टल से अपना AILET 2027 प्रवेश पत्र तुरंत डाउनलोड और प्रिंट करें।'
+    summary: 'AILET 2027 Admit Cards released on November 24, 2026 (preponed from Nov 30). Verify exam center address, photograph, and signature well before exam day.',
+    summaryHi: '24 नवंबर 2026 को प्रवेश पत्र जारी। परीक्षा केंद्र का पता, फोटो और हस्ताक्षर अवश्य जांचें।'
   },
   {
     id: 'ailet-notif-02',
     exam: 'AILET',
     academicYear: '2027',
-    stageName: 'AILET 2027 Examination (Offline Pen & Paper)',
-    stageNameHi: 'AILET 2027 परीक्षा (ऑफ़लाइन ओएमआर)',
-    status: 'upcoming',
-    scheduledDate: 'December 13, 2026 (Sunday, 2:00 PM – 4:00 PM IST)',
+    stageName: 'AILET 2027 Examination Day (Offline Pen & Paper OMR)',
+    stageNameHi: 'AILET 2027 परीक्षा दिवस (ऑफ़लाइन ओएमआर)',
+    status: 'active',
+    scheduledDate: 'Sunday, December 13, 2026 (2:00 PM – 4:00 PM IST)',
     officialSource: 'NLU Delhi Examination Cell',
     officialUrl: 'https://nationallawuniversitydelhi.in',
-    summary: '150 MCQs (UG) / 100 MCQs (PG) in 120 minutes across English (50), Current Affairs & GK (30), and Logical Reasoning (70); -0.25 negative marking.',
-    summaryHi: 'रविवार, 13 दिसंबर 2026 (दोपहर 2:00 – 4:00 बजे): 150 प्रश्न (UG), 120 मिनट, 3 खंड, -0.25 नकारात्मक अंकन।',
-    actionRequired: 'Reach test venue with printed Hall Ticket, valid Government Photo ID, and blue/black ballpoint pen.',
-    actionRequiredHi: 'हॉल टिकट, मूल फोटो पहचान पत्र और बॉलपॉइंट पेन के साथ समय पर केंद्र पहुंचें।'
+    summary: '150 MCQs (UG) / 100 MCQs (PG) in 120 minutes (-0.25 negative marking). Gate entry opens 1:00 PM, hall entry 1:30 PM, sealed envelopes distributed 1:45 PM, strict entry cutoff 2:15 PM.',
+    summaryHi: 'रविवार, 13 दिसंबर 2026 (दोपहर 2:00 – 4:00 बजे): 150 प्रश्न (UG), 120 मिनट। गेट प्रवेश दोपहर 1:00 बजे, हॉल प्रवेश 1:30 बजे, और अंतिम प्रवेश सीमा 2:15 बजे है।',
+    actionRequired: 'Carry printed Admit Card printout, Original Govt Photo ID (Aadhaar/Passport/DL/PAN), extra passport photo if needed, Blue/Black Ballpoint Pens, and transparent water bottle. Strictly NO phones/smartwatches.',
+    actionRequiredHi: 'प्रिंटेड एडमिट कार्ड, मूल सरकारी फोटो पहचान पत्र, नीला/काला बॉलपॉइंट पेन और पारदर्शी पानी की बोतल साथ ले जाएं। मोबाइल/स्मार्टवॉच पूर्णतः वर्जित हैं।'
   },
   {
     id: 'ailet-notif-03',
