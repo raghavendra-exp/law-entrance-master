@@ -117,7 +117,7 @@ export const EXAM_CONFIGS: Record<string, ExamConfig> = {
     brochureUrl: 'https://nationallawuniversitydelhi.in',
     lastVerified: '2026-12-13',
     keyHighlights: [
-      'AILET 2027 Exam Date: Sunday, December 13, 2026 (2:00 PM – 4:00 PM IST; Gate opens 1:00 PM, strict cutoff 2:15 PM)',
+      'AILET 2027 Conducted: Sunday, December 13, 2026 (2:00 PM – 4:00 PM IST)',
       '150 Multiple Choice Questions across 3 sections for B.A. LL.B. (Hons.)',
       'Section A: English Language (50 marks, 50 questions)',
       'Section B: Current Affairs & General Knowledge (30 marks, 30 questions)',
@@ -162,7 +162,7 @@ export const EXAM_CONFIGS: Record<string, ExamConfig> = {
     brochureUrl: 'https://nationallawuniversitydelhi.in',
     lastVerified: '2026-12-13',
     keyHighlights: [
-      'AILET 2027 PG Exam Date: Sunday, December 13, 2026 (2:00 PM – 4:00 PM IST)',
+      'AILET 2027 PG Conducted: Sunday, December 13, 2026 (2:00 PM – 4:00 PM IST)',
       '100 Multiple Choice Questions for LL.M. admission',
       '100 marks total in 120 minutes; +1 mark for correct, -0.25 mark for incorrect',
       'Tie-Breaking Rule (PG): Candidate higher in age, followed by computerised draw of lots',

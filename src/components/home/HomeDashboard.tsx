@@ -54,8 +54,8 @@ export const HomeDashboard: React.FC = () => {
               </span>
               <span className="text-xs font-bold text-slate-900 dark:text-white">
                 {lang === 'hi'
-                  ? 'CLAT 2027 परिणाम शीघ्र (13–16 दिसंबर) • AILET 2027 परीक्षा दिवस: 13 दिसंबर 2026 (2–4 PM)'
-                  : 'CLAT 2027 Results Awaited (Dec 13–16) • AILET 2027 Exam Day: Dec 13, 2026 (2–4 PM)'}
+                  ? 'CLAT 2027 परिणाम शीघ्र (13–15 दिसंबर) • AILET 2027 संपन्न (13 दिसंबर, उत्तर कुंजी शीघ्र)'
+                  : 'CLAT 2027 Results Awaited (Dec 13–15) • AILET 2027 Held Dec 13 (Answer Key Soon)'}
               </span>
             </div>
             <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">

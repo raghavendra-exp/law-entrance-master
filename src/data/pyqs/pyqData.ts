@@ -38,6 +38,23 @@ export const PYQ_PAPERS_CATALOG: PyqPaperSummary[] = [
     officialDownloadNote: 'Consortium of NLUs Candidate Portal (Sets A–D & Provisional Answer Key)'
   },
   {
+    id: 'pyq-ailet-ug-2027',
+    exam: 'AILET',
+    program: 'UG',
+    year: 2027,
+    totalQuestions: 150,
+    totalMarks: 150,
+    durationMinutes: 120,
+    officialPaperAvailable: true,
+    sections: [
+      { sectionName: 'English Language', questionsCount: 50 },
+      { sectionName: 'Current Affairs & GK', questionsCount: 30 },
+      { sectionName: 'Logical Reasoning', questionsCount: 70 }
+    ],
+    notableHighlights: 'Conducted Dec 13, 2026 (2:00 PM – 4:00 PM IST). Moderate-to-Tough overall: English (50 Qs) was predominantly reading-comprehension driven (Easy-to-Moderate); Logical Reasoning (70 Qs) was critical/analytical heavy and time-intensive; GK & Current Affairs blended conventional & current topics (Moderate-to-Tough).',
+    officialDownloadNote: 'NLU Delhi Official Examination Archive'
+  },
+  {
     id: 'pyq-clat-ug-2026',
     exam: 'CLAT',
     program: 'UG',
